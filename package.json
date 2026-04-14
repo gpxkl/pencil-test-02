@@ -1,0 +1,51 @@
+{
+  "name": "project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gpxkl/pencil-test-02.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gpxkl/pencil-test-02/issues"
+  },
+  "homepage": "https://github.com/gpxkl/pencil-test-02#readme",
+  "dependencies": {
+    "asap": "^2.0.6",
+    "asynckit": "^0.4.0",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.9.0",
+    "combined-stream": "^1.0.8",
+    "concat-map": "^0.0.1",
+    "delayed-stream": "^1.0.0",
+    "dezalgo": "^1.0.4",
+    "escalade": "^3.2.0",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "formidable": "^3.5.4",
+    "fs.realpath": "^1.0.0",
+    "get-caller-file": "^2.0.5",
+    "has-flag": "^4.0.0",
+    "imurmurhash": "^0.1.4",
+    "inflight": "^1.0.6",
+    "is-fullwidth-code-point": "^3.0.0",
+    "isexe": "^2.0.0",
+    "jest": "^30.3.0",
+    "makeerror": "^1.0.12",
+    "media-typer": "^1.1.0",
+    "methods": "^1.1.2",
+    "p-try": "^2.2.0",
+    "path-is-absolute": "^1.0.1",
+    "require-directory": "^2.1.1",
+    "supertest": "^7.2.2",
+    "tmpl": "^1.0.5"
+  }
+}
